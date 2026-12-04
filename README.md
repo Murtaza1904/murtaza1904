@@ -26,10 +26,10 @@ With a development background, I understand how web applications, REST APIs, aut
 ### Cybersecurity Skills & Tools:
 
 <p align="left">
-<a href="https://portswigger.net/burp" target="_blank"><img src="https://www.vectorlogo.zone/logos/portswigger/portswigger-icon.svg" alt="Burp Suite" width="40" height="40"/></a>
-<a href="https://nmap.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/nmap/nmap-icon.svg" alt="Nmap" width="40" height="40"/></a>
+<a href="https://portswigger.net/burp" target="_blank"><img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/burp-suite/default.svg" alt="Burp Suite" width="40" height="40"/></a>
+<a href="https://nmap.org/" target="_blank"><img src="https://nmap.org/images/sitelogo-nmap.svg" alt="Nmap" width="40" height="40"/></a>
 <a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
-<a href="https://www.metasploit.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/rapid7/rapid7-icon.svg" alt="Metasploit" width="40" height="40"/></a>
+<a href="https://www.metasploit.com/" target="_blank"><img src="https://www.metasploit.com/includes/images/metasploit-logo-light-external-use.svg" alt="Metasploit" width="40" height="40"/></a>
 <a href="https://sqlmap.org/" target="_blank"><img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" alt="SQLmap" width="40" height="40"/></a>
 <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
 </p>
