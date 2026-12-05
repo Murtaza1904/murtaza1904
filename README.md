@@ -34,6 +34,18 @@ With a development background, I understand how web applications, REST APIs, aut
 <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
 </p>
 
+### 🧪 Cybersecurity Platforms & Hands-on Labs
+
+I actively practice cybersecurity concepts through hands-on labs, vulnerable environments, and practical security challenges.
+
+\<p align="left"> \<a href="[https://profile.hackthebox.com/profile/019e9e00-a10b-73ef-aa85-be436c17de34](https://profile.hackthebox.com/profile/019e9e00-a10b-73ef-aa85-be436c17de34)" target="\_blank">\<img src="[https://www.hackthebox.com/images/HTB-favicon.png](https://www.hackthebox.com/images/HTB-favicon.png)" alt="Hack The Box" width="40" height="40"/>\</a> \<a href="[https://tryhackme.com/p/murtaza1904](https://tryhackme.com/p/murtaza1904)" target="\_blank">\<img src="[https://assets.tryhackme.com/img/THMlogo.png](https://assets.tryhackme.com/img/THMlogo.png)" alt="TryHackMe" width="40" height="40"/>\</a> \<a href="[https://pentesterlab.com/](https://pentesterlab.com/)" target="\_blank">\<img src="[https://pentesterlab.com/assets/logo.png](https://pentesterlab.com/assets/logo.png)" alt="PentesterLab" width="40" height="40"/>\</a> \<a href="[https://portswigger.net/web-security](https://portswigger.net/web-security)" target="\_blank">\<img src="[https://portswigger.net/content/images/logos/portswigger-logo.svg](https://portswigger.net/content/images/logos/portswigger-logo.svg)" alt="PortSwigger Web Security Academy" width="40" height="40"/>\</a> \</p>
+
+- [**Hack The Box**](https://profile.hackthebox.com/profile/019e9e00-a10b-73ef-aa85-be436c17de34) – Hands-on penetration testing, machine exploitation, and network security challenges.
+- [**TryHackMe**](https://tryhackme.com/murtaza1904) – Guided cybersecurity learning paths, practical labs, and security challenges.
+- [**PentesterLab**](https://pentesterlab.com/) – Web application security exercises and vulnerability exploitation practice.
+- [**PortSwigger Web Security Academy**](https://portswigger.net/web-security) – Practical labs covering SQL Injection, XSS, CSRF, SSRF, authentication, access control, and other web vulnerabilities.
+
+
 ### Development Skills & Tools:
 
 <p align="left">
